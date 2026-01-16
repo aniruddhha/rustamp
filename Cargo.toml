@@ -1,0 +1,8 @@
+[package]
+name = "rustamp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = { version = "0.14", features = ["tokio"] }
+rodio = "0.21.1"
